@@ -125,6 +125,8 @@ sites:
     url: https://searx.tiekoetter.com
   - name: searx.tsmdt.de
     url: https://searx.tsmdt.de
+  - name: searxng.bassblitzed.net
+    url: https://searxng.bassblitzed.net
   - name: searxng.buffon.cloud
     url: https://searxng.buffon.cloud
   - name: searxng.canine.tools
