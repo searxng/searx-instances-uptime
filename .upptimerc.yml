@@ -79,8 +79,6 @@ sites:
     url: https://search.seddens.net
   - name: search.serpensin.com
     url: https://search.serpensin.com
-  - name: search.spiralab.org
-    url: https://search.spiralab.org
   - name: search.undertale.uk
     url: https://search.undertale.uk
   - name: search.unredacted.org
@@ -109,6 +107,8 @@ sites:
     url: https://searx.ononoki.org
   - name: searx.party
     url: https://searx.party
+  - name: searx.rajimayur.me
+    url: https://searx.rajimayur.me
   - name: searx.redgarden.cv
     url: https://searx.redgarden.cv
   - name: searx.rhscz.eu
