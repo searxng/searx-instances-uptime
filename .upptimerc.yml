@@ -11,6 +11,8 @@ sites:
     url: https://anonsearch.win
   - name: baresearch.org
     url: https://baresearch.org
+  - name: boymoder.org
+    url: https://boymoder.org
   - name: failsearx.culturanerd.it
     url: https://failsearx.culturanerd.it
   - name: find.xenorio.xyz
@@ -49,8 +51,6 @@ sites:
     url: https://search.femboy.ad
   - name: search.hbubli.cc
     url: https://search.hbubli.cc
-  - name: search.im-in.space
-    url: https://search.im-in.space
   - name: search.incyberia.net
     url: https://search.incyberia.net
   - name: search.inetol.net
