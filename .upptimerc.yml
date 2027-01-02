@@ -35,6 +35,8 @@ sites:
     url: https://sear.lurx.net
   - name: search.anoni.net
     url: https://search.anoni.net
+  - name: search.azis.me
+    url: https://search.azis.me
   - name: search.banke.cloud
     url: https://search.banke.cloud
   - name: search.catboy.house
@@ -49,6 +51,8 @@ sites:
     url: https://search.ethibox.fr
   - name: search.femboy.ad
     url: https://search.femboy.ad
+  - name: search.fifo-f.eu
+    url: https://search.fifo-f.eu
   - name: search.hbubli.cc
     url: https://search.hbubli.cc
   - name: search.incyberia.net
