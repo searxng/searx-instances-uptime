@@ -1,7 +1,7 @@
 url: https://searx.party
-status: up
-code: 200
-responseTime: 431
-lastUpdated: 2027-01-01T04:08:59.683Z
+status: down
+code: 502
+responseTime: 366
+lastUpdated: 2027-01-02T00:38:44.675Z
 startTime: 2025-04-30T10:31:29.308Z
 generator: Upptime <https://github.com/upptime/upptime>
